@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Privacy Policy | Xero Plant Zone — Orange Grove Gardening</title>
+  <!-- Font Awesome 6 (free icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts: modern, readable + serif elegance -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #fffaf5;
+      color: #2c2418;
+      scroll-behavior: smooth;
+    }
+
+    /* ORANGE THEME CORE (matches main style) */
+    :root {
+      --orange-deep: #e65c1e;
+      --orange-bright: #f57c2e;
+      --orange-soft: #ffb347;
+      --orange-light: #ffe8d6;
+      --orange-pale: #fff1e6;
+      --earth-dark: #4a3728;
+      --sand: #f9e7d9;
+    }
+
+    h1, h2, h3, .logo, .nav-links a {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .container {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* header / navbar (identical to original) */
+    header {
+      background: white;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.03);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--orange-bright);
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+      flex-wrap: wrap;
+    }
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--orange-deep);
+    }
+    .logo span {
+      color: var(--earth-dark);
+      font-weight: 400;
+    }
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #3e2c21;
+      transition: 0.2s;
+      font-size: 1.05rem;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: var(--orange-deep);
+      border-bottom: 2px solid var(--orange-deep);
+      padding-bottom: 4px;
+    }
+
+    /* privacy hero */
+    .privacy-hero {
+      background: linear-gradient(120deg, #fff0e2 0%, #ffe2d0 100%);
+      padding: 60px 0 48px;
+      text-align: center;
+    }
+    .privacy-hero h1 {
+      font-size: 3rem;
+      color: var(--orange-deep);
+      margin-bottom: 16px;
+    }
+    .privacy-hero p {
+      font-size: 1.2rem;
+      color: #4e3b2c;
+      max-width: 750px;
+      margin: 0 auto;
+    }
+
+    /* content card style */
+    .privacy-card {
+      background: white;
+      border-radius: 36px;
+      padding: 48px 44px;
+      margin: 60px 0;
+      box-shadow: 0 20px 35px -12px rgba(0,0,0,0.08);
+      border: 1px solid var(--orange-light);
+    }
+    .privacy-card h2 {
+      font-size: 1.9rem;
+      color: var(--orange-deep);
+      margin: 32px 0 16px 0;
+      border-left: 5px solid var(--orange-bright);
+      padding-left: 20px;
+    }
+    .privacy-card h2:first-of-type {
+      margin-top: 0;
+    }
+    .privacy-card h3 {
+      font-size: 1.4rem;
+      margin: 24px 0 12px 0;
+      color: #c24a12;
+      font-weight: 600;
+    }
+    .privacy-card p {
+      font-size: 1.02rem;
+      line-height: 1.65;
+      margin-bottom: 18px;
+      color: #2f2a24;
+    }
+    .privacy-card ul, .privacy-card ol {
+      margin: 12px 0 20px 30px;
+    }
+    .privacy-card li {
+      margin-bottom: 10px;
+      line-height: 1.55;
+    }
+    .privacy-card a {
+      color: var(--orange-deep);
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px dotted var(--orange-soft);
+    }
+    .privacy-card a:hover {
+      color: #b03e0e;
+      border-bottom: 1px solid var(--orange-deep);
+    }
+    .highlight-box {
+      background: var(--orange-pale);
+      padding: 20px 28px;
+      border-radius: 28px;
+      margin: 30px 0;
+      border-left: 6px solid var(--orange-bright);
+    }
+    .last-updated {
+      font-size: 0.9rem;
+      color: #7a624b;
+      background: #fef5ed;
+      display: inline-block;
+      padding: 6px 18px;
+      border-radius: 50px;
+      margin-bottom: 20px;
+    }
+    .icon-orange {
+      color: var(--orange-deep);
+      margin-right: 8px;
+    }
+
+    footer {
+      background: #1e2a1c;
+      color: #f0ede8;
+      padding: 50px 0 30px;
+      margin-top: 40px;
+    }
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 40px;
+      align-items: flex-start;
+    }
+    .footer-col {
+      flex: 1;
+      min-width: 200px;
+    }
+    .footer-col h4 {
+      font-size: 1.3rem;
+      margin-bottom: 20px;
+      color: var(--orange-soft);
+    }
+    .footer-col p, .footer-col i {
+      margin: 8px 0;
+      line-height: 1.5;
+    }
+    .footer-col i {
+      margin-right: 10px;
+      color: var(--orange-bright);
+    }
+    .copyright {
+      text-align: center;
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid #3e4d35;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 800px) {
+      .navbar {
+        flex-direction: column;
+        gap: 15px;
+      }
+      .privacy-hero h1 {
+        font-size: 2.2rem;
+      }
+      .privacy-card {
+        padding: 28px 20px;
+      }
+      .privacy-card h2 {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="navbar">
+      <div class="logo">Xero<span>PlantZone</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="terms.html">Terms Of Privacy</a></li>
+        <li><a href="privacy.html" class="active">Privacy Policy</a></li>
+        <li><a href="cookies.html">Cookies Policy</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<!-- privacy policy hero -->
+<section class="privacy-hero">
+  <div class="container">
+    <h1><i class="fas fa-shield-alt"></i> Privacy Policy</h1>
+    <p>Your trust grows with us — like our orange blooms. We are committed to protecting your personal data and respecting your privacy. Read below to understand how Xero Plant Zone handles your information with care.</p>
+  </div>
+</section>
+
+<div class="container">
+  <div class="privacy-card">
+    <div class="last-updated">
+      <i class="fas fa-calendar-alt icon-orange"></i> Last Updated: April 15, 2025
+    </div>
+    <p>Welcome to Xero Plant Zone ("we", "our", "us"). Your privacy is at the heart of our gardening community. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website <strong>xeroplantzone.com</strong> (the "Site"), interact with our services, or contact us. Please read this policy carefully. By using the Site, you consent to the data practices described herein.</p>
+
+    <h2><i class="fas fa-seedling icon-orange"></i> 1. Information We Collect</h2>
+    <p>We collect information that you voluntarily provide to us when you register for newsletters, fill out our contact form, book a consultation, or participate in community events. This may include:</p>
+    <ul>
+      <li><strong>Personal Identifiers:</strong> Full name, email address, phone number, mailing address, and any details you share via messages.</li>
+      <li><strong>Gardening Preferences:</strong> Your plant zone, xeriscaping interests, favorite orange cultivars, and workshop registrations.</li>
+      <li><strong>Payment & Transaction Data:</strong> If you purchase products or book paid consultations, we collect billing details and payment method information (processed via secure third-party gateways).</li>
+      <li><strong>Automatically Collected Data:</strong> IP address, browser type, operating system, referring URLs, pages viewed, and the dates/times of your visit. We also use cookies (see our <a href="cookies.html">Cookies Policy</a>).</li>
+    </ul>
+
+    <h2><i class="fas fa-chart-line icon-orange"></i> 2. How We Use Your Information</h2>
+    <p>Xero Plant Zone uses your information for legitimate gardening-related purposes, including:</p>
+    <ul>
+      <li>Responding to your inquiries, sending gardening advice, and providing consultation services.</li>
+      <li>Sending periodic emails about orange-themed workshops, new drought-tolerant plants, and special events (you may opt out anytime).</li>
+      <li>Processing transactions, registrations, and delivering digital resources (e.g., xeriscape e-books).</li>
+      <li>Improving our website functionality, analyzing visitor trends, and enhancing user experience.</li>
+      <li>Protecting against fraudulent or unauthorized activity and complying with legal obligations.</li>
+    </ul>
+    <div class="highlight-box">
+      <i class="fas fa-leaf" style="color: #e65c1e; margin-right: 12px;"></i> <strong>Our Orange Promise:</strong> We never sell your personal data to third parties. Any sharing of information is solely to operate our gardening services (e.g., email delivery platforms, secure payment processors) under strict confidentiality agreements.
+    </div>
+
+    <h2><i class="fas fa-share-alt icon-orange"></i> 3. Sharing & Disclosure</h2>
+    <p>We may share your information only in the following circumstances:</p>
+    <ul>
+      <li><strong>Service Providers:</strong> Trusted partners who help run our website, send emails, process payments, or manage events (e.g., Garden Eventbrite, Stripe, Mailchimp). They are bound by data protection clauses.</li>
+      <li><strong>Legal Compliance:</strong> If required by law, subpoena, or governmental request to protect our rights, safety, or the rights of other gardeners.</li>
+      <li><strong>Business Transfers:</strong> In the event of a merger, acquisition, or asset sale, your information may be transferred with notice provided to you.</li>
+      <li><strong>With Your Consent:</strong> For any other purpose disclosed when you provide the data.</li>
+    </ul>
+
+    <h2><i class="fas fa-database icon-orange"></i> 4. Data Retention & Security</h2>
+    <p>We retain your personal information only as long as necessary to fulfill the purposes outlined in this policy, unless a longer retention period is required by law. For contact form inquiries, we keep records for up to 24 months to assist with recurring gardening questions. You may request deletion at any time (see Section 7).</p>
+    <p>We implement industry-standard security measures — including SSL encryption, firewalls, and restricted access — to protect your data. However, no method of transmission over the Internet is 100% secure. While we strive to protect your personal information, we cannot guarantee its absolute security.</p>
+
+    <h2><i class="fas fa-user-check icon-orange"></i> 5. Your Privacy Rights (GDPR, CCPA, and more)</h2>
+    <p>Depending on your location (e.g., California, EU, UK, or Texas), you may have the following rights regarding your personal data:</p>
+    <ul>
+      <li><strong>Right to Access:</strong> Request a copy of the personal information we hold about you.</li>
+      <li><strong>Right to Rectification:</strong> Correct inaccurate or incomplete data.</li>
+      <li><strong>Right to Erasure (“Right to be Forgotten”):</strong> Request deletion of your data, subject to legal exceptions.</li>
+      <li><strong>Right to Restrict Processing:</strong> Limit how we use your data.</li>
+      <li><strong>Right to Data Portability:</strong> Receive your data in a structured, machine-readable format.</li>
+      <li><strong>Right to Opt-Out of Marketing:</strong> Unsubscribe from promotional emails via the “unsubscribe” link or by contacting us.</li>
+    </ul>
+    <p>To exercise any of these rights, please email us at <a href="mailto:privacy@xeroplantzone.com">privacy@xeroplantzone.com</a>. We will respond within 30 days. We will never discriminate against you for exercising your privacy rights.</p>
+
+    <h2><i class="fas fa-child icon-orange"></i> 6. Children's Privacy</h2>
+    <p>Our website is intended for a general audience and does not knowingly collect personal information from children under the age of 13. If you believe a child has provided us with data without parental consent, please contact us immediately. We will promptly delete such information.</p>
+
+    <h2><i class="fas fa-globe icon-orange"></i> 7. International Data Transfers</h2>
+    <p>Xero Plant Zone is based in the United States. If you access our website from outside the US, please be aware that your information may be transferred to, stored, and processed in the US where our servers are located. By using our services, you consent to this transfer. We ensure appropriate safeguards (e.g., Standard Contractual Clauses) for data coming from the EEA or UK.</p>
+
+    <h2><i class="fas fa-cookie-bite icon-orange"></i> 8. Cookies & Tracking Technologies</h2>
+    <p>We use cookies, pixels, and similar tracking to enhance user experience, analyze trends, and remember preferences. For detailed information, please read our separate <a href="cookies.html">Cookies Policy</a>. You can manage cookie preferences via your browser settings.</p>
+
+    <h2><i class="fas fa-envelope-open-text icon-orange"></i> 9. Third-Party Links</h2>
+    <p>Our website may contain links to external gardening resources, partner nurseries, or social media platforms. We are not responsible for the privacy practices of other sites. We encourage you to read their privacy policies before providing any personal information.</p>
+
+    <h2><i class="fas fa-seal icon-orange"></i> 10. Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy occasionally to reflect changes in our practices or legal requirements. We will notify you of material changes by posting the new policy on this page and updating the “Last Updated” date. We encourage you to review this page periodically to stay informed about how we protect your data.</p>
+
+    <div class="highlight-box">
+      <i class="fas fa-hand-sparkles" style="font-size: 1.4rem; margin-right: 12px; color:#e65c1e;"></i> 
+      <strong>Have a question about your data or need assistance?</strong> Our privacy team is rooted in transparency. Contact our Data Protection Gardener at <a href="mailto:privacy@xeroplantzone.com">privacy@xeroplantzone.com</a> or write to us at: <strong>Xero Plant Zone – Privacy Office, 456 Orange Grove Lane, Suite B, Austin, TX 78701, USA.</strong>
+    </div>
+
+    <p style="margin-top: 32px; font-style: italic;">Thank you for trusting Xero Plant Zone. Together we cultivate resilient, beautiful gardens while safeguarding what matters most — your privacy.</p>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-col">
+        <h4><i class="fas fa-map-marker-alt"></i> Xero Plant Zone</h4>
+        <p>456 Orange Grove Lane, Suite B<br>Austin, Texas 78701<br>United States</p>
+        <p><i class="fas fa-phone-alt"></i> +1 (888) 937-6683 (XERO-ZONE)</p>
+        <p><i class="fas fa-envelope"></i> hello@xeroplantzone.com</p>
+      </div>
+      <div class="footer-col">
+        <h4>Gardening Resources</h4>
+        <p><i class="fas fa-leaf"></i> Orange Theme Guides</p>
+        <p><i class="fas fa-tint"></i> Xeriscape Blueprints</p>
+        <p><i class="fas fa-calendar-alt"></i> Monthly Planting Calendar</p>
+        <p><i class="fas fa-seedling"></i> 1000+ Plant Database</p>
+      </div>
+      <div class="footer-col">
+        <h4>Visit Us</h4>
+        <p>Open Mon-Fri: 9am - 6pm<br>Saturday: 10am - 4pm<br>Sunday: Closed (garden tours by reservation)</p>
+        <p><i class="fab fa-instagram"></i> @xeroplantzone &nbsp; <i class="fab fa-pinterest"></i> orange_gardens</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>© 2025 Xero Plant Zone — Cultivating Orange Resilience. All rights reserved. | Growing a greener, more vibrant world.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

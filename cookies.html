@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Cookies Policy | Xero Plant Zone — Orange Grove Gardening</title>
+  <!-- Font Awesome 6 (free icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts: modern, readable + serif elegance -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #fffaf5;
+      color: #2c2418;
+      scroll-behavior: smooth;
+    }
+
+    /* ORANGE THEME CORE (matches main style) */
+    :root {
+      --orange-deep: #e65c1e;
+      --orange-bright: #f57c2e;
+      --orange-soft: #ffb347;
+      --orange-light: #ffe8d6;
+      --orange-pale: #fff1e6;
+      --earth-dark: #4a3728;
+      --sand: #f9e7d9;
+    }
+
+    h1, h2, h3, .logo, .nav-links a {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .container {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* header / navbar (identical to original) */
+    header {
+      background: white;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.03);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--orange-bright);
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+      flex-wrap: wrap;
+    }
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--orange-deep);
+    }
+    .logo span {
+      color: var(--earth-dark);
+      font-weight: 400;
+    }
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #3e2c21;
+      transition: 0.2s;
+      font-size: 1.05rem;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: var(--orange-deep);
+      border-bottom: 2px solid var(--orange-deep);
+      padding-bottom: 4px;
+    }
+
+    /* cookies hero */
+    .cookies-hero {
+      background: linear-gradient(120deg, #fff0e2 0%, #ffe2d0 100%);
+      padding: 60px 0 48px;
+      text-align: center;
+    }
+    .cookies-hero h1 {
+      font-size: 3rem;
+      color: var(--orange-deep);
+      margin-bottom: 16px;
+    }
+    .cookies-hero p {
+      font-size: 1.2rem;
+      color: #4e3b2c;
+      max-width: 750px;
+      margin: 0 auto;
+    }
+
+    /* content card style */
+    .cookies-card {
+      background: white;
+      border-radius: 36px;
+      padding: 48px 44px;
+      margin: 60px 0;
+      box-shadow: 0 20px 35px -12px rgba(0,0,0,0.08);
+      border: 1px solid var(--orange-light);
+    }
+    .cookies-card h2 {
+      font-size: 1.9rem;
+      color: var(--orange-deep);
+      margin: 32px 0 16px 0;
+      border-left: 5px solid var(--orange-bright);
+      padding-left: 20px;
+    }
+    .cookies-card h2:first-of-type {
+      margin-top: 0;
+    }
+    .cookies-card h3 {
+      font-size: 1.4rem;
+      margin: 24px 0 12px 0;
+      color: #c24a12;
+      font-weight: 600;
+    }
+    .cookies-card p {
+      font-size: 1.02rem;
+      line-height: 1.65;
+      margin-bottom: 18px;
+      color: #2f2a24;
+    }
+    .cookies-card ul, .cookies-card ol {
+      margin: 12px 0 20px 30px;
+    }
+    .cookies-card li {
+      margin-bottom: 10px;
+      line-height: 1.55;
+    }
+    .cookies-card a {
+      color: var(--orange-deep);
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px dotted var(--orange-soft);
+    }
+    .cookies-card a:hover {
+      color: #b03e0e;
+      border-bottom: 1px solid var(--orange-deep);
+    }
+    .highlight-box {
+      background: var(--orange-pale);
+      padding: 20px 28px;
+      border-radius: 28px;
+      margin: 30px 0;
+      border-left: 6px solid var(--orange-bright);
+    }
+    .last-updated {
+      font-size: 0.9rem;
+      color: #7a624b;
+      background: #fef5ed;
+      display: inline-block;
+      padding: 6px 18px;
+      border-radius: 50px;
+      margin-bottom: 20px;
+    }
+    .icon-orange {
+      color: var(--orange-deep);
+      margin-right: 8px;
+    }
+    .cookie-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0 30px;
+      background: #fffef9;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    }
+    .cookie-table th, .cookie-table td {
+      border: 1px solid #ffe0cd;
+      padding: 14px 16px;
+      text-align: left;
+      vertical-align: top;
+    }
+    .cookie-table th {
+      background-color: #fff0e6;
+      font-weight: 700;
+      color: #b5470c;
+      font-size: 1rem;
+    }
+    .cookie-table td {
+      background-color: white;
+    }
+    @media (max-width: 750px) {
+      .cookie-table, .cookie-table thead, .cookie-table tbody, .cookie-table th, .cookie-table td, .cookie-table tr {
+        display: block;
+      }
+      .cookie-table tr {
+        margin-bottom: 18px;
+        border: 1px solid #ffd9bd;
+        border-radius: 20px;
+        padding: 6px;
+      }
+      .cookie-table td {
+        border: none;
+        position: relative;
+        padding-left: 45%;
+      }
+      .cookie-table td:before {
+        content: attr(data-label);
+        position: absolute;
+        left: 12px;
+        width: 40%;
+        font-weight: 700;
+        color: var(--orange-deep);
+      }
+    }
+
+    footer {
+      background: #1e2a1c;
+      color: #f0ede8;
+      padding: 50px 0 30px;
+      margin-top: 40px;
+    }
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 40px;
+      align-items: flex-start;
+    }
+    .footer-col {
+      flex: 1;
+      min-width: 200px;
+    }
+    .footer-col h4 {
+      font-size: 1.3rem;
+      margin-bottom: 20px;
+      color: var(--orange-soft);
+    }
+    .footer-col p, .footer-col i {
+      margin: 8px 0;
+      line-height: 1.5;
+    }
+    .footer-col i {
+      margin-right: 10px;
+      color: var(--orange-bright);
+    }
+    .copyright {
+      text-align: center;
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid #3e4d35;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 800px) {
+      .navbar {
+        flex-direction: column;
+        gap: 15px;
+      }
+      .cookies-hero h1 {
+        font-size: 2.2rem;
+      }
+      .cookies-card {
+        padding: 28px 20px;
+      }
+      .cookies-card h2 {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="navbar">
+      <div class="logo">Xero<span>PlantZone</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="terms.html">Terms Of Privacy</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="cookies.html" class="active">Cookies Policy</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<!-- cookies policy hero -->
+<section class="cookies-hero">
+  <div class="container">
+    <h1><i class="fas fa-cookie-bite"></i> Cookies Policy</h1>
+    <p>Just like our orange trees thrive with the right sunlight, our website uses cookies to improve your experience, remember preferences, and understand how gardeners explore Xero Plant Zone. Learn how we use cookies — and how you can manage them.</p>
+  </div>
+</section>
+
+<div class="container">
+  <div class="cookies-card">
+    <div class="last-updated">
+      <i class="fas fa-calendar-alt icon-orange"></i> Last Updated: April 15, 2025
+    </div>
+    <p>Welcome to the Cookies Policy of <strong>Xero Plant Zone</strong> ("we", "us", "our"). This policy explains what cookies are, how we use them on our website <strong>xeroplantzone.com</strong> (the "Site"), and your choices regarding cookie preferences. By continuing to browse the Site, you agree to our use of cookies as described in this policy, unless you have set your browser to refuse them.</p>
+
+    <h2><i class="fas fa-question-circle icon-orange"></i> 1. What Are Cookies?</h2>
+    <p>Cookies are small text files that are stored on your device (computer, tablet, or smartphone) when you visit a website. They help the website recognize your device, remember your actions and preferences (such as login details, language, and display settings) over a period of time, so you don't have to keep re-entering them. Cookies also provide valuable insights about how visitors interact with our gardening content.</p>
+
+    <h2><i class="fas fa-chart-pie icon-orange"></i> 2. How We Use Cookies at Xero Plant Zone</h2>
+    <p>We use a variety of cookies to make your gardening journey smooth, relevant, and secure. Here’s how:</p>
+    <ul>
+      <li><strong>Strictly Necessary Cookies:</strong> These are essential for the Site to function properly. They enable basic features like page navigation, access to secure areas, and form submission. The Site cannot work optimally without these cookies.</li>
+      <li><strong>Performance & Analytics Cookies:</strong> These cookies help us understand how visitors interact with our Site by collecting anonymous information. For instance, we use analytics to see which orange-themed articles are most popular, so we can create better gardening resources.</li>
+      <li><strong>Functional Cookies:</strong> They remember your preferences (e.g., your preferred zone or xeriscape filters) and provide enhanced, personalized features. They may be set by us or by third-party providers whose services we have added to our pages.</li>
+      <li><strong>Targeting / Advertising Cookies:</strong> We may occasionally partner with gardening networks to show relevant offers (e.g., drought-tolerant plant sales). These cookies track your browsing habits to deliver ads aligned with your interests. You can opt out of these via your browser settings.</li>
+    </ul>
+
+    <div class="highlight-box">
+      <i class="fas fa-seedling" style="color: #e65c1e; margin-right: 12px;"></i> 
+      <strong>🍊 Gardening Transparency:</strong> Xero Plant Zone never sells personal data collected via cookies. Any third-party cookies we allow are strictly vetted for privacy compliance and only used to improve your experience.
+    </div>
+
+    <h2><i class="fas fa-table-list icon-orange"></i> 3. Detailed Cookie Inventory</h2>
+    <p>The table below lists the main cookies used across our website. Note that some are set by us (first-party) and some by trusted partners (third-party).</p>
+    
+    <table class="cookie-table">
+      <thead>
+        <tr><th>Cookie Name</th><th>Type / Duration</th><th>Purpose</th></tr>
+      </thead>
+      <tbody>
+        <tr><td data-label="Cookie Name">xero_session</td><td data-label="Type / Duration">Strictly Necessary / Session</td><td data-label="Purpose">Maintains your session while navigating the site, remembers form inputs and login state for the community area.</td></tr>
+        <tr><td data-label="Cookie Name">preferences_zone</td><td data-label="Type / Duration">Functional / 6 months</td><td data-label="Purpose">Stores your hardiness zone and xeriscape preferences for personalized plant recommendations.</td></tr>
+        <tr><td data-label="Cookie Name">_ga, _gid</td><td data-label="Type / Duration">Analytics (Google Analytics) / 2 years & 24 hours</td><td data-label="Purpose">Helps us analyze visitor behavior, page views, and traffic sources to improve our gardening content.</td></tr>
+        <tr><td data-label="Cookie Name">_fbp</td><td data-label="Type / Duration">Marketing / 3 months</td><td data-label="Purpose">Used by Facebook to deliver relevant gardening ads and measure ad effectiveness (optional).</td></tr>
+        <tr><td data-label="Cookie Name">xero_cookie_consent</td><td data-label="Type / Duration">Necessary / 1 year</td><td data-label="Purpose">Remembers your cookie preference choices so we don't ask again for a year.</td></tr>
+        <tr><td data-label="Cookie Name">youtube_embed_*</td><td data-label="Type / Duration">Functional / Persistent</td><td data-label="Purpose">Enables embedded YouTube videos from our “Orange Grove Talks” series.</td></tr>
+      </tbody>
+    </table>
+
+    <p>We may update our cookie inventory from time to time as we add new features (like interactive garden planners). We recommend checking this page occasionally for changes.</p>
+
+    <h2><i class="fas fa-sliders-h icon-orange"></i> 4. Your Control & Consent Choices</h2>
+    <p>When you first visit Xero Plant Zone, you will see a cookie banner that allows you to accept all cookies, reject non-essential cookies, or customize your preferences. You can change your preferences at any time via the “Cookie Settings” link in our footer or by adjusting your browser settings. </p>
+    <p><strong>How to manage cookies via your browser:</strong> Most web browsers let you control cookies through their settings. You can block or delete cookies, set alerts for when cookies are being placed, or configure the browser to reject all third-party cookies. Please note that if you disable necessary cookies, some parts of our Site may not work correctly (e.g., contact forms, planting calendar tool).</p>
+    <ul>
+      <li><i class="fab fa-chrome"></i> Chrome: Settings → Privacy and Security → Cookies and other site data</li>
+      <li><i class="fab fa-firefox-browser"></i> Firefox: Options → Privacy & Security → Cookies and Site Data</li>
+      <li><i class="fab fa-safari"></i> Safari: Preferences → Privacy → Block all cookies</li>
+      <li><i class="fab fa-edge"></i> Edge: Settings → Site permissions → Cookies and site data</li>
+    </ul>
+    <p>For more detailed instructions, visit <a href="https://www.aboutcookies.org" target="_blank" rel="noopener noreferrer">aboutcookies.org</a>. You can also opt out of Google Analytics tracking by installing the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Google Analytics Opt-out Browser Add-on</a>.</p>
+
+    <h2><i class="fas fa-user-shield icon-orange"></i> 5. Third-Party Cookies & Services</h2>
+    <p>Some cookies on our Site are placed by third-party services we integrate to enhance functionality and analytics. These include:</p>
+    <ul>
+      <li><strong>Google Analytics:</strong> Provides anonymous traffic data to help us understand which garden guides and orange variety pages are most engaging. Data is processed according to Google's Privacy Policy.</li>
+      <li><strong>YouTube:</strong> We embed helpful video tutorials (e.g., pruning orange trees). YouTube may set cookies to remember preferences and track video views. We do not control YouTube's cookies.</li>
+      <li><strong>Stripe/PayPal:</strong> For payment processing on any premium workshop or digital product purchase, these services use their own necessary security cookies. We never see your full payment details.</li>
+      <li><strong>Social media buttons (Instagram, Pinterest):</strong> These buttons may set cookies to allow you to share content and help us measure campaign performance. You can block these via cookie consent tool.</li>
+    </ul>
+    <p>We recommend reviewing the privacy policies of these third-party providers for more details about how they handle your data.</p>
+
+    <h2><i class="fas fa-check-circle icon-orange"></i> 6. Cookie Duration: Session vs. Persistent</h2>
+    <p>We use both session and persistent cookies. Session cookies are temporary and expire when you close your browser. Persistent cookies remain on your device for a fixed period (e.g., 6 months or 1 year) and are activated each time you visit the Site, unless you delete them manually. Persistent cookies help us remember your preferences, like your preferred xeriscape layout or the “dark mode” toggle for night gardening reading.</p>
+
+    <h2><i class="fas fa-gavel icon-orange"></i> 7. Legal Basis for Using Cookies (GDPR & CCPA)</h2>
+    <p>For visitors from the European Economic Area, UK, or regions requiring consent, we rely on your explicit consent before placing non-essential cookies. Strictly necessary cookies are based on our legitimate interest to provide you with a functioning website. Under CCPA (California Consumer Privacy Act), we do not sell your personal information through cookies; however, you may still opt out of “share” or “sale” activities using our preference center.</p>
+
+    <div class="highlight-box">
+      <i class="fas fa-hand-peace" style="font-size: 1.4rem; margin-right: 12px; color:#e65c1e;"></i> 
+      <strong>Respecting your choices:</strong> You can change or withdraw your cookie consent at any moment by clicking the “Cookie Preferences” link (available in the footer of every page) or by contacting us directly. We honor Do Not Track (DNT) signals where technically feasible.
+    </div>
+
+    <h2><i class="fas fa-envelope icon-orange"></i> 8. More Information & Contact</h2>
+    <p>If you have any questions about our use of cookies or need assistance adjusting your cookie settings, please reach out to our Data Gardening Team. We’re here to help you cultivate a transparent and trustworthy digital environment.</p>
+    <p><strong>Email us:</strong> <a href="mailto:privacy@xeroplantzone.com">privacy@xeroplantzone.com</a><br>
+    <strong>Or write to:</strong> Xero Plant Zone – Privacy Office, 456 Orange Grove Lane, Suite B, Austin, TX 78701, USA.</p>
+    <p>For more general information about how we process your personal data, please see our <a href="privacy.html">Privacy Policy</a>.</p>
+
+    <p style="margin-top: 32px; font-style: italic;">At Xero Plant Zone, we believe that clarity and trust grow the most beautiful gardens. By understanding cookies, you take an active role in how your digital experience flourishes. Thank you for being part of our orange-loving community.</p>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-col">
+        <h4><i class="fas fa-map-marker-alt"></i> Xero Plant Zone</h4>
+        <p>456 Orange Grove Lane, Suite B<br>Austin, Texas 78701<br>United States</p>
+        <p><i class="fas fa-phone-alt"></i> +1 (888) 937-6683 (XERO-ZONE)</p>
+        <p><i class="fas fa-envelope"></i> hello@xeroplantzone.com</p>
+      </div>
+      <div class="footer-col">
+        <h4>Gardening Resources</h4>
+        <p><i class="fas fa-leaf"></i> Orange Theme Guides</p>
+        <p><i class="fas fa-tint"></i> Xeriscape Blueprints</p>
+        <p><i class="fas fa-calendar-alt"></i> Monthly Planting Calendar</p>
+        <p><i class="fas fa-seedling"></i> 1000+ Plant Database</p>
+      </div>
+      <div class="footer-col">
+        <h4>Visit Us</h4>
+        <p>Open Mon-Fri: 9am - 6pm<br>Saturday: 10am - 4pm<br>Sunday: Closed (garden tours by reservation)</p>
+        <p><i class="fab fa-instagram"></i> @xeroplantzone &nbsp; <i class="fab fa-pinterest"></i> orange_gardens</p>
+        <p><i class="fas fa-cookie-bite"></i> <a href="cookies.html" style="color:#ffb347; text-decoration:underline;">Cookie Preferences</a></p>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>© 2025 Xero Plant Zone — Cultivating Orange Resilience. All rights reserved. | Growing a greener, more vibrant world.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

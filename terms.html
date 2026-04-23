@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Terms of Service | Xero Plant Zone – Orange Grove Gardening</title>
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts: Playfair + Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #fffaf5;
+      color: #2c2418;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --orange-deep: #e65c1e;
+      --orange-bright: #f57c2e;
+      --orange-soft: #ffb347;
+      --orange-light: #ffe8d6;
+      --orange-pale: #fff1e6;
+      --earth-dark: #4a3728;
+      --sand: #f9e7d9;
+    }
+
+    h1, h2, h3, .logo, .nav-links a {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .container {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* header */
+    header {
+      background: white;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.03);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--orange-bright);
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+      flex-wrap: wrap;
+    }
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--orange-deep);
+    }
+    .logo span {
+      color: var(--earth-dark);
+      font-weight: 400;
+    }
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #3e2c21;
+      transition: 0.2s;
+      font-size: 1.05rem;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: var(--orange-deep);
+      border-bottom: 2px solid var(--orange-deep);
+      padding-bottom: 4px;
+    }
+
+    /* page header */
+    .page-header {
+      background: linear-gradient(115deg, #fff0e3 0%, #ffe3d4 100%);
+      padding: 60px 0 50px;
+      text-align: center;
+    }
+    .page-header h1 {
+      font-size: 3.2rem;
+      color: var(--orange-deep);
+      margin-bottom: 12px;
+    }
+    .page-header p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto;
+      color: #5e4432;
+    }
+
+    /* terms content */
+    .terms-content {
+      background: white;
+      border-radius: 48px;
+      padding: 48px 48px;
+      margin: 40px auto 50px;
+      box-shadow: 0 20px 35px rgba(230,92,30,0.05);
+      border: 1px solid var(--orange-light);
+    }
+    .terms-content h2 {
+      font-size: 1.8rem;
+      color: var(--orange-deep);
+      margin: 1.8rem 0 1rem 0;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--orange-soft);
+      display: inline-block;
+    }
+    .terms-content h2:first-of-type {
+      margin-top: 0;
+    }
+    .terms-content h3 {
+      font-size: 1.3rem;
+      margin: 1.5rem 0 0.8rem 0;
+      color: #4f3a28;
+      font-weight: 600;
+    }
+    .terms-content p {
+      line-height: 1.65;
+      margin-bottom: 1rem;
+      font-size: 1.02rem;
+      color: #3e2f22;
+    }
+    .terms-content ul, .terms-content ol {
+      margin: 0.8rem 0 1.2rem 2rem;
+      line-height: 1.65;
+      color: #3e2f22;
+    }
+    .terms-content li {
+      margin: 0.5rem 0;
+    }
+    .terms-content .highlight-box {
+      background: var(--orange-pale);
+      border-left: 5px solid var(--orange-deep);
+      padding: 20px 28px;
+      border-radius: 24px;
+      margin: 28px 0;
+    }
+    .terms-content .last-updated {
+      font-style: italic;
+      background: #fef3e8;
+      padding: 10px 20px;
+      border-radius: 40px;
+      display: inline-block;
+      margin-bottom: 28px;
+      font-size: 0.9rem;
+    }
+    hr {
+      margin: 32px 0;
+      border: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--orange-soft), transparent);
+    }
+
+    /* CTA section (mini) */
+    .terms-cta {
+      background: linear-gradient(135deg, #ffe2cf, #fff0e4);
+      border-radius: 48px;
+      padding: 40px 40px;
+      text-align: center;
+      margin: 20px 0 30px;
+    }
+    .terms-cta h3 {
+      font-size: 1.7rem;
+      color: #c2460e;
+      margin-bottom: 12px;
+    }
+    .btn {
+      background: var(--orange-deep);
+      color: white;
+      border: none;
+      padding: 12px 32px;
+      font-weight: 600;
+      border-radius: 40px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.2s;
+      display: inline-block;
+      text-decoration: none;
+      margin-top: 12px;
+    }
+    .btn:hover {
+      background: #c24a12;
+      transform: translateY(-2px);
+    }
+
+    /* footer */
+    footer {
+      background: #1e2a1c;
+      color: #f0ede8;
+      padding: 50px 0 30px;
+      margin-top: 70px;
+    }
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 40px;
+    }
+    .footer-col {
+      flex: 1;
+      min-width: 200px;
+    }
+    .footer-col h4 {
+      font-size: 1.3rem;
+      margin-bottom: 20px;
+      color: var(--orange-soft);
+    }
+    .footer-col p, .footer-col i {
+      margin: 8px 0;
+      line-height: 1.5;
+    }
+    .footer-col i {
+      margin-right: 10px;
+      color: var(--orange-bright);
+    }
+    .copyright {
+      text-align: center;
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid #3e4d35;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 800px) {
+      .navbar {
+        flex-direction: column;
+        gap: 15px;
+      }
+      .page-header h1 {
+        font-size: 2.2rem;
+      }
+      .terms-content {
+        padding: 28px 24px;
+      }
+      .terms-content h2 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="navbar">
+      <div class="logo">Xero<span>PlantZone</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="terms.html" class="active">Terms Of Privacy</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="cookies.html">Cookies Policy</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="page-header">
+    <div class="container">
+      <h1>🌿 Terms of Service</h1>
+      <p>Welcome to the Xero Plant Zone community. These terms outline the guidelines for using our website, resources, and services — all rooted in respect, transparency, and our shared love for orange gardens.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="terms-content">
+      <div class="last-updated">
+        <i class="fas fa-calendar-alt"></i> Last updated: April 15, 2025
+      </div>
+      
+      <h2>1. Acceptance of Terms</h2>
+      <p>By accessing or using the Xero Plant Zone website (the "Site"), including any content, tools, forums, or newsletters (collectively, the "Services"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, please do not use our Services. We reserve the right to update or modify these Terms at any time without prior notice. Your continued use of the Site after any changes constitutes acceptance of the new Terms.</p>
+      
+      <h2>2. Our Orange Promise & Community Guidelines</h2>
+      <p>Xero Plant Zone is dedicated to fostering a respectful, inclusive, and constructive environment for all gardeners — from beginners to experts. When engaging with our community (via comments, forums, social media, or events), you agree to:</p>
+      <ul>
+        <li><i class="fas fa-seedling" style="color: var(--orange-deep); margin-right: 8px;"></i> Be kind and supportive; share knowledge without judgment.</li>
+        <li><i class="fas fa-water" style="color: var(--orange-deep); margin-right: 8px;"></i> Respect water-wise and ecological gardening principles promoted by Xero Plant Zone.</li>
+        <li><i class="fas fa-copyright" style="color: var(--orange-deep); margin-right: 8px;"></i> Not post spam, offensive material, or content that infringes intellectual property rights.</li>
+        <li><i class="fas fa-hand-peace" style="color: var(--orange-deep); margin-right: 8px;"></i> Acknowledge that user-generated content (photos, tips, forum posts) may be featured by Xero Plant Zone with credit to the original creator.</li>
+      </ul>
+      
+      <h2>3. Intellectual Property Rights</h2>
+      <p>All content on this Site — including but not limited to text, graphics, logos, plant profiles, guides, downloadable PDFs, icons, images, and video content — is the property of Xero Plant Zone or its content suppliers and is protected by international copyright, trademark, and other intellectual property laws. The Xero Plant Zone name, logo, and the tagline "Grow with Nature, Thrive in Orange" are registered trademarks. You may not reproduce, distribute, modify, or republish any content without prior written consent, except for personal, non-commercial use (e.g., printing a planting guide for your own garden).</p>
+      <div class="highlight-box">
+        <i class="fas fa-info-circle" style="font-size: 1.5rem; margin-right: 12px; color: var(--orange-deep); float: left;"></i>
+        <strong>Educator & blogger notice:</strong> If you wish to quote or reference Xero Plant Zone content, please provide proper attribution and a link back to our Site. Commercial use or mass redistribution requires a licensing agreement — reach us at <strong>hello@xeroplantzone.com</strong>.
+      </div>
+      
+      <h2>4. User Accounts & Responsibilities</h2>
+      <p>Certain features (like community forums, personalized plant journals, or digital downloads) may require you to create an account. You are responsible for maintaining the confidentiality of your login credentials and for all activities that occur under your account. You agree to provide accurate, current, and complete information during registration and to update it as necessary. Xero Plant Zone reserves the right to suspend or terminate accounts that violate these Terms or engage in fraudulent or harmful activities.</p>
+      
+      <h2>5. Product & Service Information</h2>
+      <p>We strive to provide accurate plant care information, garden plans, and product recommendations. However, gardening success depends on many variables including climate, soil, and local conditions. Xero Plant Zone does not guarantee specific results (e.g., bloom size, drought survival, or harvest yields). All information is provided "as is" for educational and inspirational purposes. Any digital products (e-books, masterclasses, guides) are non-refundable once downloaded, unless defective. For physical merchandise or seed purchases, our return policy is outlined at checkout.</p>
+      
+      <h2>6. Third-Party Links & Affiliate Disclosure</h2>
+      <p>Our Site may contain links to external websites or services (such as recommended soil amendments, tool suppliers, or native seed banks). Xero Plant Zone is not responsible for the content, privacy practices, or terms of those third parties. Some links may be affiliate links, meaning we earn a small commission if you make a purchase — at no extra cost to you. This helps fund our free resources and water conservation initiatives. We only promote products that align with our regenerative and orange-obsessed ethos.</p>
+      
+      <h2>7. Limitation of Liability</h2>
+      <p>To the fullest extent permitted by law, Xero Plant Zone, its founders, employees, or partners shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including without limitation loss of plants, property damage, or personal injury resulting from the use (or misuse) of our gardening advice, tools, or workshops. You assume full responsibility for your gardening practices and any actions taken based on our content. In no event shall our total liability exceed $100 USD.</p>
+      
+      <h2>8. Indemnification</h2>
+      <p>You agree to indemnify, defend, and hold harmless Xero Plant Zone and its affiliates from any claim, demand, loss, liability, or expense (including reasonable attorney fees) arising out of your breach of these Terms, your use of the Site, or your violation of any law or third-party rights.</p>
+      
+      <h2>9. Governing Law & Dispute Resolution</h2>
+      <p>These Terms shall be governed by and construed in accordance with the laws of the State of Texas, without regard to conflict of law principles. Any dispute arising from or relating to these Terms or your use of the Site shall first be attempted to be resolved through good-faith negotiation. If unresolved, the dispute shall be submitted to binding arbitration in Austin, Texas, in accordance with the rules of the American Arbitration Association. You waive any right to participate in a class-action lawsuit or class-wide arbitration.</p>
+      
+      <h2>10. Termination & Suspension</h2>
+      <p>We reserve the right to suspend or terminate your access to the Site or Services at our sole discretion, without notice, for conduct that violates these Terms or harms other users, our brand, or legal compliance. Upon termination, you must cease using the Site and destroy any downloaded materials in your possession.</p>
+      
+      <h2>11. Entire Agreement & Severability</h2>
+      <p>These Terms constitute the entire agreement between you and Xero Plant Zone regarding the use of the Services, superseding any prior agreements. If any provision of these Terms is found to be unenforceable or invalid, that provision shall be limited or eliminated to the minimum extent necessary, and the remaining provisions shall remain in full force and effect.</p>
+      
+      <hr>
+      <p style="font-size: 0.95rem;"><i class="fas fa-envelope-open-text"></i> <strong>Questions about our Terms?</strong> Please contact our legal & gardening ethics team at <strong>legal@xeroplantzone.com</strong> or call +1 (888) 937-6683. We’re here to cultivate clarity.</p>
+    </div>
+
+    <div class="terms-cta">
+      <h3><i class="fas fa-hand-sparkles"></i> Growing together, respectfully</h3>
+      <p>By using Xero Plant Zone, you’re not just accepting terms — you’re joining a movement of responsible, orange-loving gardeners who nurture the earth and each other. Have feedback or suggestions? We’d love to hear from you.</p>
+      <a href="contact.html" class="btn"><i class="fas fa-comment-dots"></i> Contact us with questions</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-col">
+        <h4><i class="fas fa-map-marker-alt"></i> Xero Plant Zone</h4>
+        <p>456 Orange Grove Lane, Suite B<br>Austin, Texas 78701<br>United States</p>
+        <p><i class="fas fa-phone-alt"></i> +1 (888) 937-6683 (XERO-ZONE)</p>
+        <p><i class="fas fa-envelope"></i> hello@xeroplantzone.com</p>
+      </div>
+      <div class="footer-col">
+        <h4>Gardening Resources</h4>
+        <p><i class="fas fa-leaf"></i> Orange Theme Guides</p>
+        <p><i class="fas fa-tint"></i> Xeriscape Blueprints</p>
+        <p><i class="fas fa-calendar-alt"></i> Monthly Planting Calendar</p>
+        <p><i class="fas fa-seedling"></i> 1000+ Plant Database</p>
+      </div>
+      <div class="footer-col">
+        <h4>Legal & Policies</h4>
+        <p><a href="terms.html" style="color: #ffb347; text-decoration: none;">Terms of Service</a></p>
+        <p><a href="privacy.html" style="color: #ffb347; text-decoration: none;">Privacy Policy</a></p>
+        <p><a href="cookies.html" style="color: #ffb347; text-decoration: none;">Cookies Policy</a></p>
+        <p><i class="fab fa-instagram"></i> @xeroplantzone &nbsp; <i class="fab fa-pinterest"></i> orange_gardens</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>© 2025 Xero Plant Zone — Cultivating Orange Resilience. All rights reserved. | Growing a greener, more vibrant world.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

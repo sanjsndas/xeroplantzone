@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Xero Plant Zone | Contact Us — Orange Grove Gardening</title>
+  <!-- Font Awesome 6 (free icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts: modern, readable + serif elegance -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #fffaf5;
+      color: #2c2418;
+      scroll-behavior: smooth;
+    }
+
+    /* ORANGE THEME CORE (matches main style) */
+    :root {
+      --orange-deep: #e65c1e;
+      --orange-bright: #f57c2e;
+      --orange-soft: #ffb347;
+      --orange-light: #ffe8d6;
+      --orange-pale: #fff1e6;
+      --earth-dark: #4a3728;
+      --sand: #f9e7d9;
+    }
+
+    h1, h2, h3, .logo, .nav-links a {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .container {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* header / navbar (identical to original) */
+    header {
+      background: white;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.03);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--orange-bright);
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+      flex-wrap: wrap;
+    }
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--orange-deep);
+    }
+    .logo span {
+      color: var(--earth-dark);
+      font-weight: 400;
+    }
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #3e2c21;
+      transition: 0.2s;
+      font-size: 1.05rem;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: var(--orange-deep);
+      border-bottom: 2px solid var(--orange-deep);
+      padding-bottom: 4px;
+    }
+
+    /* page hero (contact specific) */
+    .contact-hero {
+      background: linear-gradient(120deg, #fff0e2 0%, #ffe2d0 100%);
+      padding: 60px 0 48px;
+      text-align: center;
+    }
+    .contact-hero h1 {
+      font-size: 3rem;
+      color: var(--orange-deep);
+      margin-bottom: 16px;
+    }
+    .contact-hero p {
+      font-size: 1.2rem;
+      color: #4e3b2c;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    /* two-column layout: form + info cards */
+    .contact-main {
+      margin: 60px 0 80px;
+    }
+    .contact-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 48px;
+    }
+    .form-col {
+      flex: 1.4;
+      background: white;
+      border-radius: 36px;
+      padding: 36px 34px;
+      box-shadow: 0 20px 35px -12px rgba(0,0,0,0.08);
+      transition: all 0.2s ease;
+      border: 1px solid var(--orange-light);
+    }
+    .info-col {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+    .info-card {
+      background: white;
+      border-radius: 28px;
+      padding: 28px 26px;
+      box-shadow: 0 12px 22px rgba(0,0,0,0.05);
+      border-left: 6px solid var(--orange-bright);
+      transition: transform 0.2s;
+    }
+    .info-card:hover {
+      transform: translateY(-5px);
+    }
+    .info-card i {
+      font-size: 2.2rem;
+      color: var(--orange-deep);
+      margin-bottom: 18px;
+    }
+    .info-card h3 {
+      font-size: 1.6rem;
+      margin-bottom: 12px;
+      color: #2f241b;
+    }
+    .info-card p, .info-card a {
+      font-size: 1rem;
+      line-height: 1.5;
+      color: #4f3e2e;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .info-card a:hover {
+      color: var(--orange-deep);
+      text-decoration: underline;
+    }
+
+    /* form styling */
+    .form-group {
+      margin-bottom: 24px;
+    }
+    label {
+      font-weight: 600;
+      display: block;
+      margin-bottom: 8px;
+      color: #3e2c1f;
+      font-size: 0.95rem;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 14px 18px;
+      border: 1.5px solid #f0e0d4;
+      border-radius: 28px;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      background: #fefcf9;
+      transition: 0.2s;
+      outline: none;
+    }
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--orange-bright);
+      box-shadow: 0 0 0 3px rgba(245,124,46,0.2);
+    }
+    textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+    .btn-submit {
+      background: var(--orange-deep);
+      color: white;
+      border: none;
+      padding: 14px 28px;
+      font-weight: 700;
+      border-radius: 40px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.2s;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+    .btn-submit:hover {
+      background: #c24a12;
+      transform: translateY(-2px);
+    }
+    .success-message {
+      background: #e9f7e3;
+      border-left: 6px solid #2e7d32;
+      padding: 16px 20px;
+      border-radius: 28px;
+      color: #1e4620;
+      margin-top: 20px;
+      display: none;
+      font-weight: 500;
+    }
+    .social-links {
+      display: flex;
+      gap: 24px;
+      margin-top: 18px;
+    }
+    .social-links a {
+      background: var(--orange-pale);
+      width: 44px;
+      height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 60px;
+      color: var(--orange-deep);
+      font-size: 1.4rem;
+      transition: 0.2s;
+    }
+    .social-links a:hover {
+      background: var(--orange-bright);
+      color: white;
+      transform: scale(1.05);
+    }
+
+    /* map placeholder / garden visual */
+    .map-card {
+      background: #fdf4ec;
+      border-radius: 28px;
+      padding: 8px;
+      overflow: hidden;
+      margin-top: 8px;
+    }
+    .map-placeholder {
+      background: #e3cfbe;
+      border-radius: 24px;
+      padding: 24px;
+      text-align: center;
+      color: #5c432e;
+      font-weight: 500;
+    }
+    .map-placeholder i {
+      font-size: 2.5rem;
+      margin-bottom: 12px;
+      color: var(--orange-deep);
+    }
+
+    /* FAQ mini accordion / extra gardening contact context */
+    .faq-section {
+      margin-top: 40px;
+      background: var(--orange-pale);
+      border-radius: 32px;
+      padding: 28px 32px;
+    }
+    .faq-section h3 {
+      font-size: 1.8rem;
+      color: var(--orange-deep);
+      margin-bottom: 20px;
+    }
+    .faq-item {
+      background: white;
+      border-radius: 20px;
+      padding: 16px 24px;
+      margin-bottom: 16px;
+      border-left: 4px solid var(--orange-soft);
+    }
+    .faq-item strong {
+      color: #c24a12;
+      font-size: 1.05rem;
+    }
+
+    footer {
+      background: #1e2a1c;
+      color: #f0ede8;
+      padding: 50px 0 30px;
+      margin-top: 40px;
+    }
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 40px;
+      align-items: flex-start;
+    }
+    .footer-col {
+      flex: 1;
+      min-width: 200px;
+    }
+    .footer-col h4 {
+      font-size: 1.3rem;
+      margin-bottom: 20px;
+      color: var(--orange-soft);
+    }
+    .footer-col p, .footer-col i {
+      margin: 8px 0;
+      line-height: 1.5;
+    }
+    .footer-col i {
+      margin-right: 10px;
+      color: var(--orange-bright);
+    }
+    .copyright {
+      text-align: center;
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid #3e4d35;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 800px) {
+      .navbar {
+        flex-direction: column;
+        gap: 15px;
+      }
+      .contact-hero h1 {
+        font-size: 2.2rem;
+      }
+      .form-col, .info-col {
+        flex: auto;
+      }
+      .contact-grid {
+        gap: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="navbar">
+      <div class="logo">Xero<span>PlantZone</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="terms.html">Terms Of Privacy</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="cookies.html">Cookies Policy</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<!-- contact hero section -->
+<section class="contact-hero">
+  <div class="container">
+    <h1><i class="fas fa-envelope-open-text"></i> Let’s Cultivate Together</h1>
+    <p>Have a question about xeriscaping, orange perennials, or our community workshops? Our garden experts are ready to help you grow. Reach out — we’d love to hear from you!</p>
+  </div>
+</section>
+
+<div class="container contact-main">
+  <div class="contact-grid">
+    <!-- LEFT COLUMN: Contact Form -->
+    <div class="form-col">
+      <h2 style="font-size: 1.9rem; margin-bottom: 12px; color: #e65c1e;"><i class="fas fa-seedling"></i> Send us a note</h2>
+      <p style="margin-bottom: 28px;">Ask about drought-resistant designs, orange plant zones, or book a garden consultation.</p>
+      <form id="contactForm" action="#" method="post">
+        <div class="form-group">
+          <label for="fullname">Full name <span style="color: #e65c1e;">*</span></label>
+          <input type="text" id="fullname" name="fullname" placeholder="e.g., Jamie Gardener" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email address <span style="color: #e65c1e;">*</span></label>
+          <input type="email" id="email" name="email" placeholder="hello@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <select id="subject" name="subject">
+            <option value="Gardening Advice">🌿 Gardening Advice / Xero Tips</option>
+            <option value="Workshops & Events">🍊 Workshops & Events</option>
+            <option value="Partnership">🤝 Partnership / Media</option>
+            <option value="General Inquiry">📬 General Inquiry</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Your message <span style="color: #e65c1e;">*</span></label>
+          <textarea id="message" name="message" placeholder="Tell us about your garden dreams or questions..." required></textarea>
+        </div>
+        <button type="submit" class="btn-submit"><i class="fas fa-paper-plane"></i> Send Orange Love</button>
+        <div id="formSuccess" class="success-message">
+          <i class="fas fa-check-circle"></i> Thanks for reaching out! Our gardening team will get back to you within 48 hours. Grow joyfully 🌱
+        </div>
+      </form>
+    </div>
+
+    <!-- RIGHT COLUMN: Info cards + location + social -->
+    <div class="info-col">
+      <div class="info-card">
+        <i class="fas fa-map-marked-alt"></i>
+        <h3>Xero Garden HQ</h3>
+        <p>456 Orange Grove Lane, Suite B<br>Austin, Texas 78701<br><i class="fas fa-clock" style="font-size: 0.9rem;"></i> Mon–Fri: 9am–6pm | Sat: 10am–4pm</p>
+        <p><i class="fas fa-phone-alt"></i> <a href="tel:+18889376683">+1 (888) 937-6683</a><br>
+        <i class="fas fa-envelope"></i> <a href="mailto:hello@xeroplantzone.com">hello@xeroplantzone.com</a></p>
+      </div>
+
+      <div class="info-card">
+        <i class="fas fa-hands-helping"></i>
+        <h3>Garden Concierge</h3>
+        <p>Need personalized xeriscape design, plant sourcing, or troubleshooting orange blooms? Our certified horticulturists offer virtual & on-site consultations. Book a free 15-min discovery call.</p>
+        <a href="#" style="display: inline-block; margin-top: 12px; background: #ffe0cf; padding: 6px 18px; border-radius: 60px; font-weight: 600;"><i class="fas fa-calendar-check"></i> Schedule now</a>
+      </div>
+
+      <div class="info-card">
+        <i class="fab fa-instagram"></i>
+        <h3>Orange Community</h3>
+        <p>Join 15k+ gardeners sharing vibrant projects, daily tips, and live Q&A. Tag @xeroplantzone to get featured.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- mini garden map impression -->
+      <div class="map-card">
+        <div class="map-placeholder">
+          <i class="fas fa-tree"></i> <i class="fas fa-sun" style="color: #f57c2e;"></i> <i class="fas fa-water"></i>
+          <p style="margin-top: 8px;"><strong>Xero Plant Zone Demonstration Garden</strong><br>Open for tours: Saturday mornings. Orange-themed xeriscape, pollinator paradise & edible trail. Come say hi!</p>
+          <p><i class="fas fa-location-dot"></i> 456 Orange Grove Lane (adjacent to HQ)</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bonus: FAQ & gardening help (extra value, aligns with massive content philosophy) -->
+  <div class="faq-section">
+    <h3><i class="fas fa-question-circle"></i> Frequently asked questions — get in touch</h3>
+    <div class="faq-item">
+      <strong><i class="fas fa-tint"></i> Do you offer xeriscaping consultations outside Texas?</strong>
+      <p>Absolutely. Our team provides virtual consults worldwide and can help you design an orange-themed drought-tolerant garden no matter your zone. Just select "Gardening Advice" in the form.</p>
+    </div>
+    <div class="faq-item">
+      <strong><i class="fas fa-seedling"></i> How can I become a Xero Plant Zone ambassador?</strong>
+      <p>We love passionate gardeners! Drop us a message with "Ambassador" in the subject line and share a bit about your gardening journey. We'll send you details about our seed-sharing program.</p>
+    </div>
+    <div class="faq-item">
+      <strong><i class="fas fa-calendar-alt"></i> When is the next "Orange Harvest Festival" workshop?</strong>
+      <p>Our annual Orange Garden Fest happens on October 12th at the HQ garden. Email us to reserve a spot. Also, monthly webinars are free for subscribers — sign up via our newsletter.</p>
+    </div>
+    <div class="faq-item">
+      <strong><i class="fas fa-box-open"></i> Can I buy orange perennial seeds / succulents directly?</strong>
+      <p>Yes! Visit our online shop (launching Spring 2025) or contact us for local pickup. We propagate exclusive drought-tolerant orange cultivars. Use contact form with "Plant Shop" request.</p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-col">
+        <h4><i class="fas fa-map-marker-alt"></i> Xero Plant Zone</h4>
+        <p>456 Orange Grove Lane, Suite B<br>Austin, Texas 78701<br>United States</p>
+        <p><i class="fas fa-phone-alt"></i> +1 (888) 937-6683 (XERO-ZONE)</p>
+        <p><i class="fas fa-envelope"></i> hello@xeroplantzone.com</p>
+      </div>
+      <div class="footer-col">
+        <h4>Gardening Resources</h4>
+        <p><i class="fas fa-leaf"></i> Orange Theme Guides</p>
+        <p><i class="fas fa-tint"></i> Xeriscape Blueprints</p>
+        <p><i class="fas fa-calendar-alt"></i> Monthly Planting Calendar</p>
+        <p><i class="fas fa-seedling"></i> 1000+ Plant Database</p>
+      </div>
+      <div class="footer-col">
+        <h4>Visit Us</h4>
+        <p>Open Mon-Fri: 9am - 6pm<br>Saturday: 10am - 4pm<br>Sunday: Closed (garden tours by reservation)</p>
+        <p><i class="fab fa-instagram"></i> @xeroplantzone &nbsp; <i class="fab fa-pinterest"></i> orange_gardens</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>© 2025 Xero Plant Zone — Cultivating Orange Resilience. All rights reserved. | Growing a greener, more vibrant world.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- simple JS form handling: displays success message without actual post (static demo) -->
+<script>
+  const contactForm = document.getElementById('contactForm');
+  const successDiv = document.getElementById('formSuccess');
+  contactForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+    // Basic validation: check required fields
+    const name = document.getElementById('fullname').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const message = document.getElementById('message').value.trim();
+    if (!name || !email || !message) {
+      alert('Please fill in all required fields (Name, Email, Message). 🌿');
+      return;
+    }
+    if (!email.includes('@') || !email.includes('.')) {
+      alert('Please enter a valid email address. 🍊');
+      return;
+    }
+    // show success message & reset optional
+    successDiv.style.display = 'block';
+    contactForm.reset();
+    // hide success after 5 seconds
+    setTimeout(() => {
+      successDiv.style.display = 'none';
+    }, 5000);
+    // also optionally scroll to success
+    successDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+</script>
+</body>
+</html>
